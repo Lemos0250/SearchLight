@@ -1,6 +1,14 @@
 {
-    "explorer.compactFolders": false,
-    "workbench.colorTheme": "Omni",
-    "editor.indentSize": 2,
-    "editor.fontSize": 14,
+  "[javascript]": {
+    "editor.defaultFormatter": "biomejs.biome"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "biomejs.biome"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "biomejs.biome"
+  },
+  "editor.codeActionsOnSave": {
+    "source.fixAll.biome": "explicit"
+  }
 }
